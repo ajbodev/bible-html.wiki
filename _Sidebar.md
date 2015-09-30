@@ -1,16 +1,16 @@
 
-* [[Home]]
+* [Home](Home)
   * [Getting Started](Home#Getting Started)
   * [Features](Home#Features)
   * [Building](Home#Building)
   * [Tests](Home#Tests)
-* [[Bible]]
-* [[Frontend]]
-  * [[Angular]]
-  * [[React]]
-  * [[Ember]]
-  * [[Mithril]]
-* [[Reference]]
-* [[TODO]]
-* [[Acknowledgement]]
-* [[License]]
+* [Bible](Bible)
+* [Frontend](Frontend)
+  * [Angular](Angular)
+  * [React](React)
+  * [Ember](Ember)
+  * [Mithril](Mithril)
+* [Reference](Reference)
+* [TODO](TODO)
+* [Acknowledgement](Acknowledgement)
+* [License](License)
